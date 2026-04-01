@@ -2,7 +2,7 @@
 setlocal
 
 set "APP_NAME=demo"
-set "PRESET=msvc"
+set "PRESET=default"
 set "CONFIG=Release"
 
 :: Resolve project root
